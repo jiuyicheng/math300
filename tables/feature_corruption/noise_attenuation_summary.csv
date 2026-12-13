@@ -1,0 +1,4 @@
+dataset,mean_noise_retention,std_noise_retention,mean_noise_reduction,signal_retention
+Chameleon,0.2538,0.0002,74.6208,0.2944
+Cora,0.4782,0.0002,52.1839,0.5843
+Texas,0.4965,0.0005,50.3529,0.6877

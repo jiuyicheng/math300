@@ -1,0 +1,4 @@
+Dataset,Nodes,Edges,Features,Classes,Average Degree
+Cora,2708,5278,1433,7,3.8981
+Texas,183,279,1703,5,3.0492
+Chameleon,2277,31371,2325,5,27.5547

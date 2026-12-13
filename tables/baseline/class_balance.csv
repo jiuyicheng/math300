@@ -1,0 +1,18 @@
+Dataset,Class,Count,Proportion (%)
+Cora,0,351,12.96
+Cora,1,217,8.01
+Cora,2,418,15.44
+Cora,3,818,30.21
+Cora,4,426,15.73
+Cora,5,298,11.00
+Cora,6,180,6.65
+Texas,0,33,18.03
+Texas,1,1,0.55
+Texas,2,18,9.84
+Texas,3,101,55.19
+Texas,4,30,16.39
+Chameleon,0,456,20.03
+Chameleon,1,460,20.20
+Chameleon,2,453,19.89
+Chameleon,3,521,22.88
+Chameleon,4,387,17.00

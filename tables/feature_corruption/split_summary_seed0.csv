@@ -1,0 +1,4 @@
+dataset,seed,train,validation,test
+Chameleon,0,1364,454,459
+Cora,0,1621,539,548
+Texas,0,108,35,40

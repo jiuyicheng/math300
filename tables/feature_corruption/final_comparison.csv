@@ -1,0 +1,4 @@
+Dataset,MLP Clean (%),MLP Noisy (%),GCN Clean (%),GCN Noisy (%),MLP Accuracy Loss (pp),GCN Accuracy Loss (pp),Clean Graph Benefit (pp),Noisy Graph Benefit (pp),Graph Benefit Increase (pp),Graph Benefit Increase SD,edge_homophily
+Cora,75.29,50.00,88.34,86.70,25.29,1.64,13.05,36.70,23.65,5.43,0.81
+Texas,81.50,59.75,59.75,50.50,21.75,9.25,-21.75,-9.25,12.50,7.36,0.06
+Chameleon,49.63,30.37,63.55,61.76,19.26,1.79,13.92,31.39,17.47,2.82,0.23

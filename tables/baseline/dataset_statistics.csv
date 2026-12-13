@@ -1,0 +1,4 @@
+Dataset,Source,Variant,Label meaning,PyG version,Edge preprocessing,Nodes,Undirected edges,Features,Classes,Feature sparsity (%),Mean degree,Isolated nodes,Connected components,Majority class (%)
+Cora,PyG Planetoid,Default Cora,Research topic,2.8.1,"Undirected, deduplicated, no self-loops",2708,5278,1433,7,98.73,3.90,0,78,30.21
+Texas,PyG WebKB,Texas,Webpage category,2.8.1,"Undirected, deduplicated, no self-loops",183,279,1703,5,95.10,3.05,0,1,55.19
+Chameleon,PyG WikipediaNetwork,Geom-GCN preprocessed,Wikipedia traffic category,2.8.1,"Undirected, deduplicated, no self-loops",2277,31371,2325,5,99.45,27.55,0,1,22.88

@@ -1,0 +1,4 @@
+Model,Checkpoint Epoch,Checkpoint Train Loss,Checkpoint Val Loss,Checkpoint Train Acc (%),Checkpoint Val Acc (%),Final Epoch,Final Train Loss,Final Val Loss,Val Loss Increase
+MLP,199,0.0960,0.4500,99.0741,82.8571,200,0.0951,0.4519,0.0019
+GCN,178,0.5091,0.8594,86.1111,71.4286,200,0.4978,0.8992,0.0398
+GAT,179,0.4017,0.8157,90.7407,74.2857,200,0.3679,0.8245,0.0088

@@ -7,3 +7,4 @@ __pycache__/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/*:Zone.Identifier
+*:Zone.Identifier

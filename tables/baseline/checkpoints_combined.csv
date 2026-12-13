@@ -1,0 +1,10 @@
+Dataset,Model,Checkpoint Epoch,Training Loss,Validation Loss,Validation Accuracy (%)
+Cora,MLP,61,0.1225,0.8052,73.6549
+Cora,GCN,77,0.1672,0.4144,88.3117
+Cora,GAT,56,0.2092,0.4287,86.4564
+Texas,MLP,199,0.0960,0.4500,82.8571
+Texas,GCN,178,0.5091,0.8594,71.4286
+Texas,GAT,179,0.4017,0.8157,74.2857
+Chameleon,MLP,18,0.5762,1.2659,47.5771
+Chameleon,GCN,180,0.7147,1.0431,63.8766
+Chameleon,GAT,91,0.4964,0.9941,64.9780

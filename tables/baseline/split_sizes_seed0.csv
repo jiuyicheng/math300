@@ -1,0 +1,4 @@
+Dataset,Train,Validation,Test,Train (%),Validation (%),Test (%)
+Chameleon,1364,454,459,59.90,19.94,20.16
+Cora,1621,539,548,59.86,19.90,20.24
+Texas,108,35,40,59.02,19.13,21.86

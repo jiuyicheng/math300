@@ -1,0 +1,4 @@
+Dataset,GCN − MLP mean (pp),GCN − MLP std (pp),GAT − MLP mean (pp),GAT − MLP std (pp),GAT − GCN mean (pp),GAT − GCN std (pp),Edge homophily
+Cora,12.628,1.900,12.354,2.247,-0.274,1.300,0.810
+Texas,-21.500,8.266,-23.250,9.283,-1.750,7.642,0.061
+Chameleon,13.551,3.223,14.793,3.250,1.242,1.591,0.230
