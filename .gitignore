@@ -2,9 +2,12 @@
 .venv/
 .venv313/
 
-# Python cache
+# Python cache files
 __pycache__/
+*.pyc
 
-# Jupyter checkpoints
-.ipynb_checkpoints/*:Zone.Identifier
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Windows metadata files
 *:Zone.Identifier
