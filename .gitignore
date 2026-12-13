@@ -1,0 +1,9 @@
+# Local virtual environments
+.venv/
+.venv313/
+
+# Python cache
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
