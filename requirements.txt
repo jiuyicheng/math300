@@ -1,0 +1,15 @@
+# Deep learning and graph neural networks
+torch==2.14.1
+torch-geometric==2.8.1
+
+# Machine learning and evaluation
+scikit-learn==1.6.1
+
+# Numerical computation and data processing
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+
+# Visualization and notebook display
+matplotlib==3.10.0
+ipython==7.34.0
